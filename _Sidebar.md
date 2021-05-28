@@ -13,4 +13,6 @@ DevOps
 &nbsp;&nbsp; [[Docker]]        
 &nbsp;&nbsp; [[Kubernetes]]         
 &nbsp;&nbsp; [[Networking Fundamentals]]             
-&nbsp;&nbsp; [[Security]]
+&nbsp;&nbsp; [[Security]]          
+[[Teams and Pairing]]      
+[[Git]]
