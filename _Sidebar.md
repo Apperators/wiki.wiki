@@ -2,9 +2,11 @@
 [[Charter]]      
 [[Directory]]       
 [[Hall of Fame]]          
-[[Resources]]
+[[Resources]]           
 Core Coding Principles                 
 &nbsp;&nbsp; [[TDD]]        
 &nbsp;&nbsp; [[TDD Example]]       
-&nbsp;&nbsp; [[Clean Code]]
-&nbsp;&nbsp; [[Refactoring]]
+&nbsp;&nbsp; [[Clean Code]]           
+&nbsp;&nbsp; [[Refactoring]]         
+DevOps         
+&nbsp;&nbsp; [[CI/CD Pipeline]]
