@@ -9,4 +9,4 @@ Core Coding Principles
 &nbsp;&nbsp; [[Clean Code]]           
 &nbsp;&nbsp; [[Refactoring]]         
 DevOps         
-&nbsp;&nbsp; [[CI/CD Pipeline]]
+&nbsp;&nbsp; [[CI CD Pipeline]]
