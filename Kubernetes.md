@@ -20,5 +20,5 @@ It uses the resources you give it to create and manage container instances, base
 [https://kubernetes.io/docs/tutorials/](https://kubernetes.io/docs/tutorials/)      
 [Kubernetes Tutorial for Beginners](https://www.youtube.com/watch?v=X48VuDVv0do) 3.5 hours
 
-*There are also great paid courses you can find on Udemy and other course sites.*
+*There are also great paid courses you can find on Udemy and other course sites.*             
 **Like this one:** [https://www.udemy.com/course/certified-kubernetes-administrator-with-practice-tests/](https://www.udemy.com/course/certified-kubernetes-administrator-with-practice-tests/)
