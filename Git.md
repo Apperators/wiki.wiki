@@ -1,5 +1,5 @@
 ## Git Flow
-There aren't any hard and fast rules other than make sure to pull before you push and resolve any merge conflicts. And NEVER push code with failing tests or no tests. If you need to push failing code or tests so that someone else can pull it and work on a solution, it is preferred that you push to a branch. We also encourage (in accordance with the Space CAMP survival guide) using pull rebase instead of pulling and resolving merge conflicts.
+There aren't any hard and fast rules other than make sure to pull before you push and resolve any merge conflicts. And NEVER push code with failing tests or no tests. If you need to push failing code or tests so that someone else can pull it and work on a solution, it is preferred that you push to a branch. We also encourage using pull rebase instead of pulling and resolving merge conflicts.
 
 *If anything is developed outside of the pairing context then it must be thoroughly peer reviewed before being pushed. 
 
