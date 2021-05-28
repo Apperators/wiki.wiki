@@ -1,2 +1,4 @@
-[[Home]]
-[[Charter]]
+[[Home]]      
+[[Charter]]      
+[[Directory]]       
+[[Hall of Fame]]
