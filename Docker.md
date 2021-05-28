@@ -116,7 +116,7 @@ RUN npm run build
 
 RUN rm -rf node_modules/public-encrypt/test/
 
-FROM registry.il2.dsop.io/platform-one/devops/pipeline-templates/base-image/harden-nodejs12:12.19.0
+FROM < a registry here >
 
 COPY --from=builder /app /app
 
