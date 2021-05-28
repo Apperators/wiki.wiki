@@ -9,7 +9,7 @@ It uses the resources you give it to create and manage container instances, base
 
 ### Architecture Overview
 
-![Kubernetes_Chart](uploads/2eb70f11f6d31258d38a8dd64340beee/Kubernetes_Chart.png)
+!!! Need to Upload Photo of Architecture !!!
 
 ## Cheat Sheets
 [https://kubernetes.io/docs/reference/kubectl/cheatsheet/](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
