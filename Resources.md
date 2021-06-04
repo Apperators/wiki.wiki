@@ -30,6 +30,6 @@
 - [The Wrong Abstraction](https://sandimetz.com/blog/2016/1/20/the-wrong-abstraction) by Sandi Metz
 - [Promises in TypeScript](https://dev.to/javier_toledo/playing-with-promises-and-concurrency-in-typescript-54ii)
 - [A Guide to Threat Modelling for Developers](https://martinfowler.com/articles/agile-threat-modelling.html) by Martin Fowler
-- [On Pair Programming](https://martinfowler.com/articles/on-pair-programming.html) by Martin Fowler
+- [On Pair Programming](https://martinfowler.com/articles/on-pair-programming.html) by Birgitta Böckeler and Nina Siessegger
 
 If you have resource suggestions, please contact an [Apperator Organizer](https://code.il2.dso.mil/apperators/apperators-wiki/-/wikis/Directory#apperator-organizers) via Mattermost.
