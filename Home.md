@@ -35,7 +35,7 @@ The Basic Apperator Developer Pipeline:
 
 A candidate must meet the following requirements to become an Apperator:
 
-* Read the SpaceCAMP Apperators wiki and the [Required Reading for Base Apperator Patch](https://code.il2.dso.mil/apperators/apperators-wiki/-/wikis/Resources).
+* Read the SpaceCAMP Apperators wiki and the [Required Reading for Base Apperator Patch](https://github.com/Apperators/wiki/wiki/Resources).
 * 3 months on a SpaceCAMP project development team
 * Nomination from at least 2 developer teammates who can vouch for candidate's ability:
    - to be driver and navigator in the coding pair 
