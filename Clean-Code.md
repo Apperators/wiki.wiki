@@ -112,7 +112,7 @@ promotes internally consistent usage across the boundary, and has fewer maintena
 points when the third-party code changes.
 
 ### Unit Tests
-Apperators has a whole page dedicated to TDD and unit tests [here](https://code.il2.dsop.io/apperators/apperators-wiki/-/wikis/Core-Coding-Principles/TDD).
+Apperators has a whole page dedicated to TDD and unit tests [here](https://github.com/Apperators/wiki/wiki/TDD).
 
 ### Classes
 - Follow standard practice for variable declaration: variables at the top, private static followed by private instance. 
