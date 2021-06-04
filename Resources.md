@@ -20,7 +20,7 @@
 - [Regular Expression Explosion](https://www.youtube.com/watch?v=IP5xnHm45s4)
 - [Code Smells: RailsConf 2016 - Get a Whiff of This](https://www.youtube.com/watch?v=PJjHfa5yxlU) by Sandi Metz
 - [Making Architecture Matter](https://www.youtube.com/watch?v=DngAZyWMGR0) by Martin Fowler
-- [Patterns of Effective Teams](https://www.youtube.com/watch?v=lvs7VEsQzKY)
+- [Patterns of Effective Teams](https://www.youtube.com/watch?v=lvs7VEsQzKY) by Dan North
 
 # Articles           
 - [Software Testing Guide](https://www.martinfowler.com/testing/)               
