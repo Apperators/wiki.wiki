@@ -32,4 +32,4 @@
 - [A Guide to Threat Modelling for Developers](https://martinfowler.com/articles/agile-threat-modelling.html) by Martin Fowler
 - [On Pair Programming](https://martinfowler.com/articles/on-pair-programming.html) by Birgitta Böckeler and Nina Siessegger
 
-If you have resource suggestions, please contact an [Apperator Organizer](https://code.il2.dso.mil/apperators/apperators-wiki/-/wikis/Directory#apperator-organizers) via Mattermost.
+If you have resource suggestions, please contact an [Apperator Organizer](https://github.com/Apperators/wiki/wiki/Directory) via Mattermost.
