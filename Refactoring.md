@@ -44,7 +44,7 @@ Then what? Here are some points to guide you on your journey to well-refactored 
 "Improve code by identifying and removing smells, and have faith that as the code improves, a path to openness will appear. Making existing code open to a new requirement often requires identifying and naming abstractions." (*99 Bottles*, p.74)
 
 Smells:                   
-First check the [Clean Code](https://code.il2.dsop.io/apperators/apperators-wiki/-/wikis/Core-Coding-Principles/Clean%20Code) standards for Naming, Functions, Formatting, etc... to see if your code is violating any of the principles. Then look for stuff like:       
+First check the [Clean Code](https://github.com/Apperators/wiki/wiki/Resources) standards for Naming, Functions, Formatting, etc... to see if your code is violating any of the principles. Then look for stuff like:       
 - **Duplication**. We all know this one and it's good to remove duplication. DON'T forget, though, making a wrong abstraction is worse than leaving a little duplication. 
 - **Positive conditionals** are typically easier to understand than negatives. Also, consider encapsulating conditional logic to make it more expressive.                 
 - Avoid **hidden temporal couplings** i.e. x() must be executed before y() but no one can explicitly see that. Make it obvious somehow.
