@@ -1,7 +1,7 @@
 ## What is TDD?
 Test Driven Development (TDD) is a procedure by which code is written. There are three main concepts in TDD: red, green, and refactor. Red represents writing a failing unit test before any production code is written, green is the stage where just enough production code is written to make that test pass, and the refactor stage is for making the production code better without changing the behavior.
 
-![image](uploads/53d477cda908d42217378886c403e16b/image.png)
+![](https://marsner.com/wp-content/uploads/test-driven-development-TDD.png)
 
 Extract from *Clean Code* p.122:
 > #### The Three Laws of TDD
