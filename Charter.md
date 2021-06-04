@@ -13,7 +13,7 @@ We value **professionalism**.
 #### Responsibilities:
 We expect Apperators to care about code. Strive to write good code, be open to learning, and work to progress your abilities. No one here expects you to be perfect or write flawless code, but we do expect you to care. Care about the code quality, architecture, and cleanliness. Care about the future readers of your code, whether they are your teammates or developers who might join the project in the future, or even yourself. We also expect Apperators to care about people by reflecting the core values.
 
-#### Process to become an Apperator: [Home](https://code.il2.dso.mil/apperators/apperators-wiki/-/wikis/home#how-are-the-apperators)
+#### Process to become an Apperator: [Home](https://github.com/Apperators/wiki/wiki)
 
 ## IV. President and Co-president
 We believe it is important to have two people coordinate Apperators to share responsibilities, keep each other in check, collaborate, and ensure that Apperators is fulfilling the vision and need.
