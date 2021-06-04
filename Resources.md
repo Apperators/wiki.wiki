@@ -20,6 +20,7 @@
 - [Regular Expression Explosion](https://www.youtube.com/watch?v=IP5xnHm45s4)
 - [Code Smells: RailsConf 2016 - Get a Whiff of This](https://www.youtube.com/watch?v=PJjHfa5yxlU) by Sandi Metz
 - [Making Architecture Matter](https://www.youtube.com/watch?v=DngAZyWMGR0) by Martin Fowler
+- [Patterns of Effective Teams](https://www.youtube.com/watch?v=lvs7VEsQzKY)
 
 # Articles           
 - [Software Testing Guide](https://www.martinfowler.com/testing/)               
@@ -29,5 +30,6 @@
 - [The Wrong Abstraction](https://sandimetz.com/blog/2016/1/20/the-wrong-abstraction) by Sandi Metz
 - [Promises in TypeScript](https://dev.to/javier_toledo/playing-with-promises-and-concurrency-in-typescript-54ii)
 - [A Guide to Threat Modelling for Developers](https://martinfowler.com/articles/agile-threat-modelling.html) by Martin Fowler
+- [On Pair Programming](https://martinfowler.com/articles/on-pair-programming.html) by Martin Fowler
 
 If you have resource suggestions, please contact an [Apperator Organizer](https://code.il2.dso.mil/apperators/apperators-wiki/-/wikis/Directory#apperator-organizers) via Mattermost.
