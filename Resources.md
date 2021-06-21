@@ -31,5 +31,5 @@
 - [Promises in TypeScript](https://dev.to/javier_toledo/playing-with-promises-and-concurrency-in-typescript-54ii)
 - [A Guide to Threat Modelling for Developers](https://martinfowler.com/articles/agile-threat-modelling.html) by Martin Fowler
 - [On Pair Programming](https://martinfowler.com/articles/on-pair-programming.html) by Birgitta Böckeler and Nina Siessegger
-
+- [15 Incredibly Useful Tips To Drive High Team Performance](https://blog.vantagecircle.com/drive-team-performance/) 
 If you have resource suggestions, please contact an [Apperator Organizer](https://github.com/Apperators/wiki/wiki/Directory) via Mattermost.
