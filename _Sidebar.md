@@ -9,7 +9,7 @@ Core Coding Principles
 &nbsp;&nbsp; [[Clean Code]]           
 &nbsp;&nbsp; [[Refactoring]]         
 DevOps         
-&nbsp;&nbsp; [[CICD Pipelines]]       
+&nbsp;&nbsp; [[CICD]]       
 &nbsp;&nbsp; [[Docker]]        
 &nbsp;&nbsp; [[Kubernetes]]         
 &nbsp;&nbsp; [[Networking Fundamentals]]             
