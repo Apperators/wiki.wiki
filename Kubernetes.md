@@ -5,7 +5,7 @@
 Kubernetes does not create hosting machines or docker images! 
 
 ### What It Does
-It uses the resources you give it to create and manage container instances, based on configuration files you feed it.
+It uses the configuration files you give it to create and manage container instances.
 
 ## Cheat Sheets
 [https://kubernetes.io/docs/reference/kubectl/cheatsheet/](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
