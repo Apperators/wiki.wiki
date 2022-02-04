@@ -34,6 +34,10 @@ Use grep to find things quickly:
   * ``k get pods --show-labels | grep 'env=prod\|tier=frontend’``
   * ``k get pods --show-labels | grep -E 'env=prod|tier=frontend’``
 
+Encoding:
+* ``echo -n “string” | base64``
+* ``echo -n “xiow=ef” | base64 —decode``
+
 Don't forget to use the ``-h`` flag:
 * ``kubectl create -h``
 * ``kubectl expose -h``
