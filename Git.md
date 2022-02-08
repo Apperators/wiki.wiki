@@ -41,3 +41,7 @@ There aren't any hard and fast rules other than make sure to pull before you pus
 `git stash apply` --> apply last stash entry without removing from stash  
 `git stash push -m "<stash message>"` --> stash changes with a message  
 `git stash pop stash@{n}` --> remove particular entry from stash list  
+
+### Remove Branches
+`git branch | grep -v "master" | xargs git branch -D` --> removes all local branches except for master
+`git branch -d <branch name>` --> remove specific local branch
