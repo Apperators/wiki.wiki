@@ -1,6 +1,6 @@
 
 
-## What is a CI/CD
+## What is CI/CD
 
 CI/CD an agile mindset and process for getting code from developer machines into the hands of users as quickly as possible with as small a failure rate as possible. The two main pieces of this "doctrine" are continuous integration and continuous deployment (or delivery). There is a lot to CI/CD but the basic principles are:
 * developers work from the trunk or master branch (or as close to it as allowed) and merge code into trunk daily
